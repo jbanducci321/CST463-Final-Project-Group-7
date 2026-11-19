@@ -1,0 +1,27 @@
+# virtual environment
+.venv/
+venv/
+
+# data and credentials
+data/
+kaggle.json
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.keras
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
