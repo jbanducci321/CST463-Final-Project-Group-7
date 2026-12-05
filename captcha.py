@@ -113,6 +113,7 @@ class FiveHeadCNN(nn.Module):
 
 def loss_fn(logits, y):
     """Sum of the 5 per-position cross-entropy losses."""
+    y = y.long()
     return sum(F.cross_entropy(logits[:, i], y[:, i]) for i in range(N_POSITIONS))
 
 
