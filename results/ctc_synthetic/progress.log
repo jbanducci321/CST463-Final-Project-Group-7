@@ -1,0 +1,6 @@
+[1/6] +   0 generated, seed 0 | epoch 50: val char 0.014 captcha 0.006 | epoch 150: val char 0.955 captcha 0.900 | best 0.912 | real-train char 1.000 | 96s
+[2/6] +   0 generated, seed 1 | epoch 50: val char 0.076 captcha 0.044 | epoch 150: val char 0.929 captcha 0.919 | best 0.963 | real-train char 1.000 | 97s
+[3/6] +   0 generated, seed 2 | epoch 50: val char 0.000 captcha 0.000 | epoch 150: val char 0.909 captcha 0.894 | best 0.912 | real-train char 1.000 | 99s
+[4/6] +5000 generated, seed 0 | epoch 50: val char 0.991 captcha 0.981 | epoch 150: val char 1.000 captcha 1.000 | best 1.000 | real-train char 1.000 | 731s
+[5/6] +5000 generated, seed 1 | epoch 50: val char 1.000 captcha 1.000 | epoch 150: val char 1.000 captcha 1.000 | best 1.000 | real-train char 1.000 | 710s
+[6/6] +5000 generated, seed 2 | epoch 50: val char 0.993 captcha 0.988 | epoch 150: val char 1.000 captcha 1.000 | best 1.000 | real-train char 1.000 | 716s

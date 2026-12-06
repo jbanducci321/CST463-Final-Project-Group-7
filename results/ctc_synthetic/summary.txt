@@ -1,0 +1,12 @@
++0 generated, epoch 50, seed 0: char 0.014 | captcha 0.006 | best captcha 0.006 (epoch 50) | gap 0.004
++0 generated, epoch 50, seed 1: char 0.076 | captcha 0.044 | best captcha 0.044 (epoch 50) | gap 0.024
++0 generated, epoch 50, seed 2: char 0.000 | captcha 0.000 | best captcha 0.000 (epoch 1) | gap 0.000
++0 generated, epoch 150, seed 0: char 0.955 | captcha 0.900 | best captcha 0.912 (epoch 82) | gap 0.045
++0 generated, epoch 150, seed 1: char 0.929 | captcha 0.919 | best captcha 0.963 (epoch 77) | gap 0.071
++0 generated, epoch 150, seed 2: char 0.909 | captcha 0.894 | best captcha 0.912 (epoch 148) | gap 0.091
++5000 generated, epoch 50, seed 0: char 0.991 | captcha 0.981 | best captcha 1.000 (epoch 28) | gap 0.008
++5000 generated, epoch 50, seed 1: char 1.000 | captcha 1.000 | best captcha 1.000 (epoch 36) | gap 0.000
++5000 generated, epoch 50, seed 2: char 0.993 | captcha 0.988 | best captcha 1.000 (epoch 17) | gap 0.007
++5000 generated, epoch 150, seed 0: char 1.000 | captcha 1.000 | best captcha 1.000 (epoch 28) | gap 0.000
++5000 generated, epoch 150, seed 1: char 1.000 | captcha 1.000 | best captcha 1.000 (epoch 36) | gap 0.000
++5000 generated, epoch 150, seed 2: char 1.000 | captcha 1.000 | best captcha 1.000 (epoch 17) | gap 0.000
