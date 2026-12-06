@@ -1,0 +1,54 @@
+[1/54] plain, lr 1e-3                 +   0 generated, seed 0 | val char acc 0.715 | val captcha acc 0.225 | best 0.237 | real-train char acc 1.000 | dead units 0.90 | 11s
+[2/54] plain, lr 1e-3                 +   0 generated, seed 1 | val char acc 0.777 | val captcha acc 0.350 | best 0.394 | real-train char acc 1.000 | dead units 0.88 | 10s
+[3/54] plain, lr 1e-3                 +   0 generated, seed 2 | val char acc 0.614 | val captcha acc 0.087 | best 0.106 | real-train char acc 0.995 | dead units 0.93 | 10s
+[4/54] plain, lr 1e-3                 +5000 generated, seed 0 | val char acc 0.572 | val captcha acc 0.062 | best 0.087 | real-train char acc 0.797 | dead units 0.97 | 62s
+[5/54] plain, lr 1e-3                 +5000 generated, seed 1 | val char acc 0.954 | val captcha acc 0.850 | best 0.850 | real-train char acc 1.000 | dead units 0.92 | 62s
+[6/54] plain, lr 1e-3                 +5000 generated, seed 2 | val char acc 0.122 | val captcha acc 0.000 | best 0.000 | real-train char acc 0.126 | dead units 0.99 | 62s
+[7/54] batch norm, lr 1e-3            +   0 generated, seed 0 | val char acc 0.889 | val captcha acc 0.637 | best 0.675 | real-train char acc 1.000 | dead units 0.00 | 10s
+[8/54] batch norm, lr 1e-3            +   0 generated, seed 1 | val char acc 0.890 | val captcha acc 0.625 | best 0.644 | real-train char acc 1.000 | dead units 0.00 | 10s
+[9/54] batch norm, lr 1e-3            +   0 generated, seed 2 | val char acc 0.886 | val captcha acc 0.625 | best 0.662 | real-train char acc 1.000 | dead units 0.00 | 10s
+[10/54] batch norm, lr 1e-3            +5000 generated, seed 0 | val char acc 0.976 | val captcha acc 0.925 | best 0.925 | real-train char acc 1.000 | dead units 0.00 | 62s
+[11/54] batch norm, lr 1e-3            +5000 generated, seed 1 | val char acc 0.973 | val captcha acc 0.900 | best 0.912 | real-train char acc 1.000 | dead units 0.00 | 62s
+[12/54] batch norm, lr 1e-3            +5000 generated, seed 2 | val char acc 0.971 | val captcha acc 0.900 | best 0.906 | real-train char acc 1.000 | dead units 0.00 | 62s
+[13/54] batch norm + drop 0.5, lr 1e-3 +   0 generated, seed 0 | val char acc 0.921 | val captcha acc 0.681 | best 0.713 | real-train char acc 1.000 | dead units 0.00 | 10s
+[14/54] batch norm + drop 0.5, lr 1e-3 +   0 generated, seed 1 | val char acc 0.913 | val captcha acc 0.694 | best 0.725 | real-train char acc 1.000 | dead units 0.00 | 10s
+[15/54] batch norm + drop 0.5, lr 1e-3 +   0 generated, seed 2 | val char acc 0.907 | val captcha acc 0.681 | best 0.719 | real-train char acc 1.000 | dead units 0.00 | 10s
+[16/54] batch norm + drop 0.5, lr 1e-3 +5000 generated, seed 0 | val char acc 0.976 | val captcha acc 0.912 | best 0.925 | real-train char acc 1.000 | dead units 0.00 | 63s
+[17/54] batch norm + drop 0.5, lr 1e-3 +5000 generated, seed 1 | val char acc 0.969 | val captcha acc 0.894 | best 0.931 | real-train char acc 1.000 | dead units 0.00 | 63s
+[18/54] batch norm + drop 0.5, lr 1e-3 +5000 generated, seed 2 | val char acc 0.970 | val captcha acc 0.887 | best 0.938 | real-train char acc 1.000 | dead units 0.00 | 63s
+[19/54] plain                          +   0 generated, seed 0 | val char acc 0.852 | val captcha acc 0.481 | best 0.487 | real-train char acc 1.000 | dead units 0.73 | 10s
+[20/54] plain                          +   0 generated, seed 1 | val char acc 0.811 | val captcha acc 0.406 | best 0.419 | real-train char acc 1.000 | dead units 0.77 | 10s
+[21/54] plain                          +   0 generated, seed 2 | val char acc 0.830 | val captcha acc 0.444 | best 0.450 | real-train char acc 1.000 | dead units 0.78 | 10s
+[22/54] plain                          +5000 generated, seed 0 | val char acc 0.956 | val captcha acc 0.844 | best 0.856 | real-train char acc 1.000 | dead units 0.81 | 62s
+[23/54] plain                          +5000 generated, seed 1 | val char acc 0.959 | val captcha acc 0.856 | best 0.869 | real-train char acc 1.000 | dead units 0.81 | 62s
+[24/54] plain                          +5000 generated, seed 2 | val char acc 0.964 | val captcha acc 0.881 | best 0.881 | real-train char acc 1.000 | dead units 0.84 | 62s
+[25/54] batch norm                     +   0 generated, seed 0 | val char acc 0.754 | val captcha acc 0.344 | best 0.350 | real-train char acc 1.000 | dead units 0.00 | 10s
+[26/54] batch norm                     +   0 generated, seed 1 | val char acc 0.716 | val captcha acc 0.219 | best 0.244 | real-train char acc 1.000 | dead units 0.00 | 10s
+[27/54] batch norm                     +   0 generated, seed 2 | val char acc 0.755 | val captcha acc 0.300 | best 0.319 | real-train char acc 1.000 | dead units 0.00 | 10s
+[28/54] batch norm                     +5000 generated, seed 0 | val char acc 0.970 | val captcha acc 0.887 | best 0.894 | real-train char acc 1.000 | dead units 0.00 | 62s
+[29/54] batch norm                     +5000 generated, seed 1 | val char acc 0.957 | val captcha acc 0.844 | best 0.856 | real-train char acc 1.000 | dead units 0.00 | 63s
+[30/54] batch norm                     +5000 generated, seed 2 | val char acc 0.956 | val captcha acc 0.856 | best 0.869 | real-train char acc 1.000 | dead units 0.00 | 62s
+[31/54] dropout 0.3                    +   0 generated, seed 0 | val char acc 0.675 | val captcha acc 0.156 | best 0.156 | real-train char acc 0.969 | dead units 0.86 | 10s
+[32/54] dropout 0.3                    +   0 generated, seed 1 | val char acc 0.713 | val captcha acc 0.188 | best 0.219 | real-train char acc 0.987 | dead units 0.84 | 10s
+[33/54] dropout 0.3                    +   0 generated, seed 2 | val char acc 0.696 | val captcha acc 0.150 | best 0.156 | real-train char acc 0.965 | dead units 0.87 | 10s
+[34/54] dropout 0.3                    +5000 generated, seed 0 | val char acc 0.656 | val captcha acc 0.163 | best 0.169 | real-train char acc 0.808 | dead units 0.93 | 63s
+[35/54] dropout 0.3                    +5000 generated, seed 1 | val char acc 0.770 | val captcha acc 0.287 | best 0.319 | real-train char acc 0.896 | dead units 0.91 | 62s
+[36/54] dropout 0.3                    +5000 generated, seed 2 | val char acc 0.536 | val captcha acc 0.037 | best 0.056 | real-train char acc 0.657 | dead units 0.95 | 62s
+[37/54] dropout 0.5                    +   0 generated, seed 0 | val char acc 0.391 | val captcha acc 0.019 | best 0.025 | real-train char acc 0.627 | dead units 0.93 | 10s
+[38/54] dropout 0.5                    +   0 generated, seed 1 | val char acc 0.384 | val captcha acc 0.013 | best 0.019 | real-train char acc 0.671 | dead units 0.92 | 10s
+[39/54] dropout 0.5                    +   0 generated, seed 2 | val char acc 0.493 | val captcha acc 0.025 | best 0.031 | real-train char acc 0.777 | dead units 0.90 | 10s
+[40/54] dropout 0.5                    +5000 generated, seed 0 | val char acc 0.164 | val captcha acc 0.006 | best 0.006 | real-train char acc 0.205 | dead units 0.98 | 62s
+[41/54] dropout 0.5                    +5000 generated, seed 1 | val char acc 0.081 | val captcha acc 0.000 | best 0.000 | real-train char acc 0.092 | dead units 1.00 | 62s
+[42/54] dropout 0.5                    +5000 generated, seed 2 | val char acc 0.083 | val captcha acc 0.000 | best 0.000 | real-train char acc 0.098 | dead units 1.00 | 62s
+[43/54] batch norm + drop 0.3          +   0 generated, seed 0 | val char acc 0.799 | val captcha acc 0.388 | best 0.412 | real-train char acc 1.000 | dead units 0.00 | 10s
+[44/54] batch norm + drop 0.3          +   0 generated, seed 1 | val char acc 0.787 | val captcha acc 0.362 | best 0.362 | real-train char acc 1.000 | dead units 0.00 | 10s
+[45/54] batch norm + drop 0.3          +   0 generated, seed 2 | val char acc 0.796 | val captcha acc 0.406 | best 0.456 | real-train char acc 1.000 | dead units 0.00 | 10s
+[46/54] batch norm + drop 0.3          +5000 generated, seed 0 | val char acc 0.974 | val captcha acc 0.900 | best 0.912 | real-train char acc 1.000 | dead units 0.00 | 63s
+[47/54] batch norm + drop 0.3          +5000 generated, seed 1 | val char acc 0.956 | val captcha acc 0.831 | best 0.900 | real-train char acc 1.000 | dead units 0.00 | 62s
+[48/54] batch norm + drop 0.3          +5000 generated, seed 2 | val char acc 0.965 | val captcha acc 0.875 | best 0.906 | real-train char acc 1.000 | dead units 0.00 | 63s
+[49/54] batch norm + drop 0.5          +   0 generated, seed 0 | val char acc 0.840 | val captcha acc 0.525 | best 0.525 | real-train char acc 1.000 | dead units 0.00 | 10s
+[50/54] batch norm + drop 0.5          +   0 generated, seed 1 | val char acc 0.814 | val captcha acc 0.425 | best 0.425 | real-train char acc 1.000 | dead units 0.00 | 10s
+[51/54] batch norm + drop 0.5          +   0 generated, seed 2 | val char acc 0.819 | val captcha acc 0.444 | best 0.463 | real-train char acc 1.000 | dead units 0.00 | 11s
+[52/54] batch norm + drop 0.5          +5000 generated, seed 0 | val char acc 0.967 | val captcha acc 0.887 | best 0.912 | real-train char acc 1.000 | dead units 0.00 | 63s
+[53/54] batch norm + drop 0.5          +5000 generated, seed 1 | val char acc 0.968 | val captcha acc 0.881 | best 0.894 | real-train char acc 1.000 | dead units 0.00 | 63s
+[54/54] batch norm + drop 0.5          +5000 generated, seed 2 | val char acc 0.965 | val captcha acc 0.875 | best 0.900 | real-train char acc 1.000 | dead units 0.00 | 63s

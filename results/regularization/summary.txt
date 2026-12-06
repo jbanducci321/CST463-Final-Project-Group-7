@@ -1,0 +1,72 @@
+plain, lr 1e-3 | +0 generated
+  seed 0: final char 0.715 | final captcha 0.225 | best captcha 0.237 (epoch 47) | gap 0.285 | dead units 0.89 -> 0.90
+  seed 1: final char 0.777 | final captcha 0.350 | best captcha 0.394 (epoch 43) | gap 0.223 | dead units 0.89 -> 0.88
+  seed 2: final char 0.614 | final captcha 0.087 | best captcha 0.106 (epoch 39) | gap 0.381 | dead units 0.92 -> 0.93
+plain, lr 1e-3 | +5000 generated
+  seed 0: final char 0.572 | final captcha 0.062 | best captcha 0.087 (epoch 48) | gap 0.225 | dead units 0.98 -> 0.97
+  seed 1: final char 0.954 | final captcha 0.850 | best captcha 0.850 (epoch 40) | gap 0.046 | dead units 0.98 -> 0.92
+  seed 2: final char 0.122 | final captcha 0.000 | best captcha 0.000 (epoch 1) | gap 0.003 | dead units 1.00 -> 0.99
+batch norm, lr 1e-3 | +0 generated
+  seed 0: final char 0.889 | final captcha 0.637 | best captcha 0.675 (epoch 38) | gap 0.111 | dead units 0.37 -> 0.00
+  seed 1: final char 0.890 | final captcha 0.625 | best captcha 0.644 (epoch 21) | gap 0.110 | dead units 0.40 -> 0.00
+  seed 2: final char 0.886 | final captcha 0.625 | best captcha 0.662 (epoch 13) | gap 0.114 | dead units 0.37 -> 0.00
+batch norm, lr 1e-3 | +5000 generated
+  seed 0: final char 0.976 | final captcha 0.925 | best captcha 0.925 (epoch 25) | gap 0.024 | dead units 0.00 -> 0.00
+  seed 1: final char 0.973 | final captcha 0.900 | best captcha 0.912 (epoch 15) | gap 0.027 | dead units 0.00 -> 0.00
+  seed 2: final char 0.971 | final captcha 0.900 | best captcha 0.906 (epoch 25) | gap 0.029 | dead units 0.00 -> 0.00
+batch norm + drop 0.5, lr 1e-3 | +0 generated
+  seed 0: final char 0.921 | final captcha 0.681 | best captcha 0.713 (epoch 39) | gap 0.079 | dead units 0.42 -> 0.00
+  seed 1: final char 0.913 | final captcha 0.694 | best captcha 0.725 (epoch 40) | gap 0.087 | dead units 0.45 -> 0.00
+  seed 2: final char 0.907 | final captcha 0.681 | best captcha 0.719 (epoch 32) | gap 0.093 | dead units 0.38 -> 0.00
+batch norm + drop 0.5, lr 1e-3 | +5000 generated
+  seed 0: final char 0.976 | final captcha 0.912 | best captcha 0.925 (epoch 30) | gap 0.024 | dead units 0.00 -> 0.00
+  seed 1: final char 0.969 | final captcha 0.894 | best captcha 0.931 (epoch 30) | gap 0.031 | dead units 0.00 -> 0.00
+  seed 2: final char 0.970 | final captcha 0.887 | best captcha 0.938 (epoch 38) | gap 0.030 | dead units 0.00 -> 0.00
+plain | +0 generated
+  seed 0: final char 0.852 | final captcha 0.481 | best captcha 0.487 (epoch 43) | gap 0.148 | dead units 0.78 -> 0.73
+  seed 1: final char 0.811 | final captcha 0.406 | best captcha 0.419 (epoch 47) | gap 0.189 | dead units 0.81 -> 0.77
+  seed 2: final char 0.830 | final captcha 0.444 | best captcha 0.450 (epoch 41) | gap 0.170 | dead units 0.84 -> 0.78
+plain | +5000 generated
+  seed 0: final char 0.956 | final captcha 0.844 | best captcha 0.856 (epoch 42) | gap 0.044 | dead units 0.86 -> 0.81
+  seed 1: final char 0.959 | final captcha 0.856 | best captcha 0.869 (epoch 42) | gap 0.041 | dead units 0.85 -> 0.81
+  seed 2: final char 0.964 | final captcha 0.881 | best captcha 0.881 (epoch 27) | gap 0.036 | dead units 0.88 -> 0.84
+batch norm | +0 generated
+  seed 0: final char 0.754 | final captcha 0.344 | best captcha 0.350 (epoch 47) | gap 0.246 | dead units 0.40 -> 0.00
+  seed 1: final char 0.716 | final captcha 0.219 | best captcha 0.244 (epoch 16) | gap 0.284 | dead units 0.44 -> 0.00
+  seed 2: final char 0.755 | final captcha 0.300 | best captcha 0.319 (epoch 48) | gap 0.245 | dead units 0.47 -> 0.00
+batch norm | +5000 generated
+  seed 0: final char 0.970 | final captcha 0.887 | best captcha 0.894 (epoch 44) | gap 0.030 | dead units 0.00 -> 0.00
+  seed 1: final char 0.957 | final captcha 0.844 | best captcha 0.856 (epoch 45) | gap 0.043 | dead units 0.00 -> 0.00
+  seed 2: final char 0.956 | final captcha 0.856 | best captcha 0.869 (epoch 10) | gap 0.044 | dead units 0.00 -> 0.00
+dropout 0.3 | +0 generated
+  seed 0: final char 0.675 | final captcha 0.156 | best captcha 0.156 (epoch 50) | gap 0.294 | dead units 0.86 -> 0.86
+  seed 1: final char 0.713 | final captcha 0.188 | best captcha 0.219 (epoch 39) | gap 0.274 | dead units 0.89 -> 0.84
+  seed 2: final char 0.696 | final captcha 0.150 | best captcha 0.156 (epoch 47) | gap 0.269 | dead units 0.91 -> 0.87
+dropout 0.3 | +5000 generated
+  seed 0: final char 0.656 | final captcha 0.163 | best captcha 0.169 (epoch 46) | gap 0.152 | dead units 0.95 -> 0.93
+  seed 1: final char 0.770 | final captcha 0.287 | best captcha 0.319 (epoch 44) | gap 0.126 | dead units 0.96 -> 0.91
+  seed 2: final char 0.536 | final captcha 0.037 | best captcha 0.056 (epoch 37) | gap 0.121 | dead units 0.98 -> 0.95
+dropout 0.5 | +0 generated
+  seed 0: final char 0.391 | final captcha 0.019 | best captcha 0.025 (epoch 44) | gap 0.236 | dead units 0.91 -> 0.93
+  seed 1: final char 0.384 | final captcha 0.013 | best captcha 0.019 (epoch 47) | gap 0.287 | dead units 0.91 -> 0.92
+  seed 2: final char 0.493 | final captcha 0.025 | best captcha 0.031 (epoch 41) | gap 0.284 | dead units 0.90 -> 0.90
+dropout 0.5 | +5000 generated
+  seed 0: final char 0.164 | final captcha 0.006 | best captcha 0.006 (epoch 50) | gap 0.041 | dead units 0.98 -> 0.98
+  seed 1: final char 0.081 | final captcha 0.000 | best captcha 0.000 (epoch 1) | gap 0.011 | dead units 1.00 -> 1.00
+  seed 2: final char 0.083 | final captcha 0.000 | best captcha 0.000 (epoch 1) | gap 0.015 | dead units 1.00 -> 1.00
+batch norm + drop 0.3 | +0 generated
+  seed 0: final char 0.799 | final captcha 0.388 | best captcha 0.412 (epoch 30) | gap 0.201 | dead units 0.40 -> 0.00
+  seed 1: final char 0.787 | final captcha 0.362 | best captcha 0.362 (epoch 50) | gap 0.213 | dead units 0.45 -> 0.00
+  seed 2: final char 0.796 | final captcha 0.406 | best captcha 0.456 (epoch 48) | gap 0.204 | dead units 0.48 -> 0.00
+batch norm + drop 0.3 | +5000 generated
+  seed 0: final char 0.974 | final captcha 0.900 | best captcha 0.912 (epoch 47) | gap 0.026 | dead units 0.00 -> 0.00
+  seed 1: final char 0.956 | final captcha 0.831 | best captcha 0.900 (epoch 45) | gap 0.043 | dead units 0.00 -> 0.00
+  seed 2: final char 0.965 | final captcha 0.875 | best captcha 0.906 (epoch 46) | gap 0.035 | dead units 0.00 -> 0.00
+batch norm + drop 0.5 | +0 generated
+  seed 0: final char 0.840 | final captcha 0.525 | best captcha 0.525 (epoch 50) | gap 0.160 | dead units 0.42 -> 0.00
+  seed 1: final char 0.814 | final captcha 0.425 | best captcha 0.425 (epoch 50) | gap 0.186 | dead units 0.48 -> 0.00
+  seed 2: final char 0.819 | final captcha 0.444 | best captcha 0.463 (epoch 46) | gap 0.181 | dead units 0.49 -> 0.00
+batch norm + drop 0.5 | +5000 generated
+  seed 0: final char 0.967 | final captcha 0.887 | best captcha 0.912 (epoch 32) | gap 0.033 | dead units 0.00 -> 0.00
+  seed 1: final char 0.968 | final captcha 0.881 | best captcha 0.894 (epoch 36) | gap 0.032 | dead units 0.00 -> 0.00
+  seed 2: final char 0.965 | final captcha 0.875 | best captcha 0.900 (epoch 40) | gap 0.035 | dead units 0.00 -> 0.00

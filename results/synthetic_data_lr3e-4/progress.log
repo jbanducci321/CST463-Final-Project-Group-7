@@ -1,0 +1,18 @@
+[1/18] +    0 generated, seed 0 | val char acc 0.852 | val captcha acc 0.481 | best 0.487 | real-train char acc 1.000 | 9s
+[2/18] +    0 generated, seed 1 | val char acc 0.811 | val captcha acc 0.406 | best 0.419 | real-train char acc 1.000 | 9s
+[3/18] +    0 generated, seed 2 | val char acc 0.830 | val captcha acc 0.444 | best 0.450 | real-train char acc 1.000 | 9s
+[4/18] + 1000 generated, seed 0 | val char acc 0.905 | val captcha acc 0.637 | best 0.656 | real-train char acc 1.000 | 21s
+[5/18] + 1000 generated, seed 1 | val char acc 0.898 | val captcha acc 0.613 | best 0.637 | real-train char acc 1.000 | 20s
+[6/18] + 1000 generated, seed 2 | val char acc 0.876 | val captcha acc 0.537 | best 0.550 | real-train char acc 1.000 | 20s
+[7/18] + 2500 generated, seed 0 | val char acc 0.910 | val captcha acc 0.662 | best 0.681 | real-train char acc 1.000 | 35s
+[8/18] + 2500 generated, seed 1 | val char acc 0.878 | val captcha acc 0.569 | best 0.600 | real-train char acc 1.000 | 35s
+[9/18] + 2500 generated, seed 2 | val char acc 0.927 | val captcha acc 0.725 | best 0.738 | real-train char acc 1.000 | 35s
+[10/18] + 5000 generated, seed 0 | val char acc 0.956 | val captcha acc 0.844 | best 0.856 | real-train char acc 1.000 | 59s
+[11/18] + 5000 generated, seed 1 | val char acc 0.959 | val captcha acc 0.856 | best 0.869 | real-train char acc 1.000 | 58s
+[12/18] + 5000 generated, seed 2 | val char acc 0.964 | val captcha acc 0.881 | best 0.881 | real-train char acc 1.000 | 58s
+[13/18] + 7500 generated, seed 0 | val char acc 0.961 | val captcha acc 0.863 | best 0.875 | real-train char acc 1.000 | 83s
+[14/18] + 7500 generated, seed 1 | val char acc 0.933 | val captcha acc 0.738 | best 0.744 | real-train char acc 1.000 | 83s
+[15/18] + 7500 generated, seed 2 | val char acc 0.954 | val captcha acc 0.844 | best 0.856 | real-train char acc 1.000 | 83s
+[16/18] +10000 generated, seed 0 | val char acc 0.971 | val captcha acc 0.894 | best 0.912 | real-train char acc 1.000 | 107s
+[17/18] +10000 generated, seed 1 | val char acc 0.956 | val captcha acc 0.844 | best 0.875 | real-train char acc 1.000 | 107s
+[18/18] +10000 generated, seed 2 | val char acc 0.961 | val captcha acc 0.856 | best 0.863 | real-train char acc 1.000 | 107s
