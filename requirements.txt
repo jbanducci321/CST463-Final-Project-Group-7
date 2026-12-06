@@ -7,3 +7,4 @@ pillow==13.0.0
 matplotlib==3.11.2
 scikit-learn==1.9.1
 jupyter==1.1.1
+captcha==0.7.1
