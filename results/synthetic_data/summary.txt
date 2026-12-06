@@ -1,0 +1,42 @@
++0 generated (baseline)
+  seed 0: final char acc 0.715 | final captcha acc 0.225 | best captcha acc 0.237 (epoch 47)
+  seed 1: final char acc 0.777 | final captcha acc 0.350 | best captcha acc 0.394 (epoch 43)
+  seed 2: final char acc 0.614 | final captcha acc 0.087 | best captcha acc 0.106 (epoch 39)
+  MEAN:   final char acc 0.702 ± 0.067 | final captcha acc 0.221 ± 0.107 | best captcha acc 0.246 ± 0.118
+  Gap (real training images): 0.296 | Gap (all training images): 0.296
+
++1000 generated
+  seed 0: final char acc 0.365 | final captcha acc 0.000 | best captcha acc 0.013 (epoch 22)
+  seed 1: final char acc 0.470 | final captcha acc 0.006 | best captcha acc 0.037 (epoch 49)
+  seed 2: final char acc 0.393 | final captcha acc 0.006 | best captcha acc 0.019 (epoch 26)
+  MEAN:   final char acc 0.409 ± 0.044 | final captcha acc 0.004 ± 0.003 | best captcha acc 0.023 ± 0.011
+  Gap (real training images): 0.211 | Gap (all training images): 0.207
+
++2500 generated
+  seed 0: final char acc 0.657 | final captcha acc 0.075 | best captcha acc 0.106 (epoch 41)
+  seed 1: final char acc 0.573 | final captcha acc 0.050 | best captcha acc 0.094 (epoch 49)
+  seed 2: final char acc 0.091 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+  MEAN:   final char acc 0.440 ± 0.249 | final captcha acc 0.042 ± 0.031 | best captcha acc 0.067 ± 0.047
+  Gap (real training images): 0.125 | Gap (all training images): 0.104
+
++5000 generated
+  seed 0: final char acc 0.572 | final captcha acc 0.062 | best captcha acc 0.087 (epoch 48)
+  seed 1: final char acc 0.954 | final captcha acc 0.850 | best captcha acc 0.850 (epoch 40)
+  seed 2: final char acc 0.122 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+  MEAN:   final char acc 0.550 ± 0.340 | final captcha acc 0.304 ± 0.387 | best captcha acc 0.312 ± 0.382
+  Gap (real training images): 0.091 | Gap (all training images): 0.089
+
++7500 generated
+  seed 0: final char acc 0.919 | final captcha acc 0.719 | best captcha acc 0.731 (epoch 48)
+  seed 1: final char acc 0.086 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+  seed 2: final char acc 0.347 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+  MEAN:   final char acc 0.451 ± 0.348 | final captcha acc 0.240 ± 0.339 | best captcha acc 0.244 ± 0.345
+  Gap (real training images): 0.075 | Gap (all training images): 0.066
+
++10000 generated
+  seed 0: final char acc 0.637 | final captcha acc 0.119 | best captcha acc 0.169 (epoch 48)
+  seed 1: final char acc 0.080 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+  seed 2: final char acc 0.326 | final captcha acc 0.000 | best captcha acc 0.006 (epoch 11)
+  MEAN:   final char acc 0.348 ± 0.228 | final captcha acc 0.040 ± 0.056 | best captcha acc 0.058 ± 0.078
+  Gap (real training images): 0.147 | Gap (all training images): 0.146
+
