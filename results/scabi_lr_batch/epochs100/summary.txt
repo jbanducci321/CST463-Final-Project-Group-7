@@ -8,6 +8,13 @@ seed 2: final char acc 0.599 | final captcha acc 0.081 | best captcha acc 0.094 
 MEAN:   final char acc 0.715 ± 0.083 | final captcha acc 0.250 ± 0.121 | best captcha acc 0.260 ± 0.119
 Train minus validation char accuracy: 0.285
 
+Batch 64, cosine LR from 1e-4
+seed 0: final char acc 0.855 | final captcha acc 0.531 | best captcha acc 0.537 (epoch 79)
+seed 1: final char acc 0.823 | final captcha acc 0.450 | best captcha acc 0.450 (epoch 97)
+seed 2: final char acc 0.861 | final captcha acc 0.544 | best captcha acc 0.550 (epoch 72)
+MEAN:   final char acc 0.846 ± 0.017 | final captcha acc 0.508 ± 0.042 | best captcha acc 0.513 ± 0.044
+Train minus validation char accuracy: 0.154
+
 Batch 64, cosine LR from 3e-4
 seed 0: final char acc 0.850 | final captcha acc 0.469 | best captcha acc 0.469 (epoch 55)
 seed 1: final char acc 0.834 | final captcha acc 0.450 | best captcha acc 0.456 (epoch 65)

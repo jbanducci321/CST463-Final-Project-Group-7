@@ -8,7 +8,10 @@ Only the training settings change:
                     3e-4, 1e-3, or 3e-3 and falling to 0 by the last epoch
 
 That is 12 setups x 3 seeds = 36 runs. Batch 64 + flat 1e-3 is the baseline
-itself, rerun on this machine so the comparison is like for like.
+itself, rerun on this machine so the comparison is like for like. Afterwards,
+cosine from 1e-4 was added to check below 3e-4; it was run at batch 64 only:
+
+    python lr_batch_experiments.py --setup bs64_cosine_1e-4
 
 Usage (from the repo folder, with the virtual environment active):
 
@@ -42,7 +45,9 @@ from captcha import FiveHeadCNN, evaluate, get_device, load_data, loss_fn, set_s
 
 SEEDS = [0, 1, 2]
 BATCH_SIZES = [64, 32, 16]                      # 64 first, so the baseline finishes first
-SCHEDULES = [("flat", 1e-3), ("cosine", 3e-4), ("cosine", 1e-3), ("cosine", 3e-3)]
+# cosine 1e-4 was added after the first grid, to check whether a learning rate
+# below 3e-4 is better still (only batch 64 was run with it).
+SCHEDULES = [("flat", 1e-3), ("cosine", 1e-4), ("cosine", 3e-4), ("cosine", 1e-3), ("cosine", 3e-3)]
 BASELINE = "bs64_flat_1e-3"
 RESULTS_ROOT = Path(__file__).parent / "results" / "scabi_lr_batch"
 
@@ -269,7 +274,7 @@ def write_plots(runs, done, out_dir, epochs):
             r = finished.get(setup_name(b, s, lr))
             if r:
                 grid[i, j] = np.mean([x["best_captcha"] for x in r.values()])
-    fig, ax = plt.subplots(figsize=(7, 3.6))
+    fig, ax = plt.subplots(figsize=(1.8 * len(SCHEDULES) + 1.5, 3.6))
     im = ax.imshow(grid, cmap="viridis", vmin=0, vmax=max(0.01, np.nanmax(grid)))
     ax.set_xticks(range(len(SCHEDULES)), col_labels)
     ax.set_yticks(range(len(BATCH_SIZES)), [f"batch {b}" for b in BATCH_SIZES])
@@ -285,7 +290,7 @@ def write_plots(runs, done, out_dir, epochs):
     plt.close(fig)
 
     # Curves: one panel per setup, train and validation captcha accuracy (mean, shaded min to max).
-    fig, axes = plt.subplots(len(BATCH_SIZES), len(SCHEDULES), figsize=(16, 10), sharex=True, sharey=True)
+    fig, axes = plt.subplots(len(BATCH_SIZES), len(SCHEDULES), figsize=(4 * len(SCHEDULES), 10), sharex=True, sharey=True)
     for i, b in enumerate(BATCH_SIZES):
         for j, (s, lr) in enumerate(SCHEDULES):
             ax = axes[i, j]

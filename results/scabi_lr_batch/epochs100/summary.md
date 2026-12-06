@@ -5,6 +5,7 @@ Best = highest validation whole-CAPTCHA accuracy at any epoch. Gap = train minus
 
 | Setup | Final char acc | Final captcha acc | Best captcha acc | vs baseline | Best epoch (mean) | Gap | Seed 2 best captcha | Seeds |
 |---|---|---|---|---|---|---|---|---|
+| Batch 64, cosine LR from 1e-4 | 0.846 ± 0.017 | 0.508 ± 0.042 | **0.513 ± 0.044** | +25.2 pts | 83 | 0.154 | 0.550 | 3/3 |
 | Batch 64, cosine LR from 3e-4 | 0.835 ± 0.012 | 0.446 ± 0.021 | **0.452 ± 0.016** | +19.2 pts | 58 | 0.165 | 0.431 | 3/3 |
 | Batch 32, cosine LR from 3e-4 | 0.785 ± 0.028 | 0.325 ± 0.072 | **0.333 ± 0.069** | +7.3 pts | 60 | 0.215 | 0.237 | 3/3 |
 | Batch 16, cosine LR from 3e-4 | 0.752 ± 0.062 | 0.283 ± 0.118 | **0.298 ± 0.121** | +3.7 pts | 69 | 0.248 | 0.206 | 3/3 |
