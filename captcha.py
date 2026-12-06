@@ -111,6 +111,31 @@ class FiveHeadCNN(nn.Module):
         return torch.stack([head(features) for head in self.heads], dim=1)
 
 
+class sharedHeadCNN(nn.Module):
+    def __init__(self, n_chars=19, features_per_position=64):
+        super().__init__()
+        self.features_per_position = features_per_position
+
+        self.encoder = nn.Sequential(
+            conv_block(1, 32),
+            conv_block(32, 64),
+            conv_block(64, 128),
+            conv_block(128, 128),
+            nn.Flatten(),
+        )
+
+        self.position_features = nn.Sequential(
+            nn.Linear(128 * 3 * 12, N_POSITIONS * features_per_position),
+            nn.ReLU(),
+        )
+        self.classifier = nn.Linear(features_per_position, n_chars)
+    def forward(self, x):
+        features = self.encoder(x) # (batch, 128)
+        features = self.position_features(features) # (batch, 320)
+        features = features.reshape(x.size(0), N_POSITIONS, self.features_per_position)  # (batch, 5, 64)
+        return self.classifier(features) # (batch, 5, n_chars)
+
+
 def loss_fn(logits, y):
     """Sum of the 5 per-position cross-entropy losses."""
     return sum(F.cross_entropy(logits[:, i], y[:, i]) for i in range(N_POSITIONS))
