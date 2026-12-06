@@ -1,0 +1,111 @@
+Batch size x learning-rate schedule | 100 epochs | validation set | seeds [0, 1, 2]
+
+
+Batch 64, flat LR 1e-3 (baseline)
+seed 0: final char acc 0.775 | final captcha acc 0.356 | best captcha acc 0.362 (epoch 77)
+seed 1: final char acc 0.773 | final captcha acc 0.312 | best captcha acc 0.325 (epoch 90)
+seed 2: final char acc 0.599 | final captcha acc 0.081 | best captcha acc 0.094 (epoch 85)
+MEAN:   final char acc 0.715 ± 0.083 | final captcha acc 0.250 ± 0.121 | best captcha acc 0.260 ± 0.119
+Train minus validation char accuracy: 0.285
+
+Batch 64, cosine LR from 3e-4
+seed 0: final char acc 0.850 | final captcha acc 0.469 | best captcha acc 0.469 (epoch 55)
+seed 1: final char acc 0.834 | final captcha acc 0.450 | best captcha acc 0.456 (epoch 65)
+seed 2: final char acc 0.820 | final captcha acc 0.419 | best captcha acc 0.431 (epoch 55)
+MEAN:   final char acc 0.835 ± 0.012 | final captcha acc 0.446 ± 0.021 | best captcha acc 0.452 ± 0.016
+Train minus validation char accuracy: 0.165
+
+Batch 64, cosine LR from 1e-3
+seed 0: final char acc 0.784 | final captcha acc 0.331 | best captcha acc 0.362 (epoch 40)
+seed 1: final char acc 0.727 | final captcha acc 0.212 | best captcha acc 0.231 (epoch 39)
+seed 2: final char acc 0.619 | final captcha acc 0.081 | best captcha acc 0.113 (epoch 65)
+MEAN:   final char acc 0.710 ± 0.068 | final captcha acc 0.208 ± 0.102 | best captcha acc 0.235 ± 0.102
+Train minus validation char accuracy: 0.290
+
+Batch 64, cosine LR from 3e-3
+seed 0: final char acc 0.424 | final captcha acc 0.013 | best captcha acc 0.019 (epoch 83)
+seed 1: final char acc 0.231 | final captcha acc 0.000 | best captcha acc 0.006 (epoch 85)
+seed 2: final char acc 0.194 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.283 ± 0.101 | final captcha acc 0.004 ± 0.006 | best captcha acc 0.008 ± 0.008
+Train minus validation char accuracy: 0.218
+
+Batch 32, flat LR 1e-3
+seed 0: final char acc 0.700 | final captcha acc 0.188 | best captcha acc 0.188 (epoch 61)
+seed 1: final char acc 0.634 | final captcha acc 0.113 | best captcha acc 0.113 (epoch 90)
+seed 2: final char acc 0.239 | final captcha acc 0.000 | best captcha acc 0.006 (epoch 67)
+MEAN:   final char acc 0.524 ± 0.204 | final captcha acc 0.100 ± 0.077 | best captcha acc 0.102 ± 0.074
+Train minus validation char accuracy: 0.296
+
+Batch 32, cosine LR from 3e-4
+seed 0: final char acc 0.818 | final captcha acc 0.394 | best captcha acc 0.400 (epoch 64)
+seed 1: final char acc 0.787 | final captcha acc 0.356 | best captcha acc 0.362 (epoch 66)
+seed 2: final char acc 0.749 | final captcha acc 0.225 | best captcha acc 0.237 (epoch 50)
+MEAN:   final char acc 0.785 ± 0.028 | final captcha acc 0.325 ± 0.072 | best captcha acc 0.333 ± 0.069
+Train minus validation char accuracy: 0.215
+
+Batch 32, cosine LR from 1e-3
+seed 0: final char acc 0.733 | final captcha acc 0.194 | best captcha acc 0.200 (epoch 45)
+seed 1: final char acc 0.430 | final captcha acc 0.031 | best captcha acc 0.037 (epoch 77)
+seed 2: final char acc 0.181 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.448 ± 0.225 | final captcha acc 0.075 ± 0.085 | best captcha acc 0.079 ± 0.087
+Train minus validation char accuracy: 0.309
+
+Batch 32, cosine LR from 3e-3
+seed 0: final char acc 0.237 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 1: final char acc 0.091 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 2: final char acc 0.091 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.140 ± 0.069 | final captcha acc 0.000 ± 0.000 | best captcha acc 0.000 ± 0.000
+Train minus validation char accuracy: 0.054
+
+Batch 16, flat LR 1e-3
+seed 0: final char acc 0.530 | final captcha acc 0.037 | best captcha acc 0.069 (epoch 54)
+seed 1: final char acc 0.130 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 2: final char acc 0.128 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.263 ± 0.189 | final captcha acc 0.012 ± 0.018 | best captcha acc 0.023 ± 0.032
+Train minus validation char accuracy: 0.191
+
+Batch 16, cosine LR from 3e-4
+seed 0: final char acc 0.840 | final captcha acc 0.450 | best captcha acc 0.469 (epoch 79)
+seed 1: final char acc 0.708 | final captcha acc 0.212 | best captcha acc 0.219 (epoch 82)
+seed 2: final char acc 0.709 | final captcha acc 0.188 | best captcha acc 0.206 (epoch 47)
+MEAN:   final char acc 0.752 ± 0.062 | final captcha acc 0.283 ± 0.118 | best captcha acc 0.298 ± 0.121
+Train minus validation char accuracy: 0.248
+
+Batch 16, cosine LR from 1e-3
+seed 0: final char acc 0.531 | final captcha acc 0.094 | best captcha acc 0.100 (epoch 70)
+seed 1: final char acc 0.179 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 2: final char acc 0.156 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.289 ± 0.172 | final captcha acc 0.031 ± 0.044 | best captcha acc 0.033 ± 0.047
+Train minus validation char accuracy: 0.225
+
+Batch 16, cosine LR from 3e-3
+seed 0: final char acc 0.101 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 1: final char acc 0.091 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 2: final char acc 0.091 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.095 ± 0.005 | final captcha acc 0.000 ± 0.000 | best captcha acc 0.000 ± 0.000
+Train minus validation char accuracy: 0.019
+
+================================================================================
+Flat-LR setups at epoch 50 (same runs, cut at epoch 50)
+
+
+Batch 64, flat LR 1e-3 (baseline) @ 50 epochs
+seed 0: final char acc 0.767 | final captcha acc 0.338 | best captcha acc 0.344 (epoch 41)
+seed 1: final char acc 0.770 | final captcha acc 0.306 | best captcha acc 0.312 (epoch 46)
+seed 2: final char acc 0.550 | final captcha acc 0.075 | best captcha acc 0.075 (epoch 47)
+MEAN:   final char acc 0.696 ± 0.103 | final captcha acc 0.240 ± 0.117 | best captcha acc 0.244 ± 0.120
+Train minus validation char accuracy: 0.290
+
+Batch 32, flat LR 1e-3 @ 50 epochs
+seed 0: final char acc 0.661 | final captcha acc 0.150 | best captcha acc 0.150 (epoch 48)
+seed 1: final char acc 0.541 | final captcha acc 0.069 | best captcha acc 0.069 (epoch 33)
+seed 2: final char acc 0.205 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.469 ± 0.193 | final captcha acc 0.073 ± 0.061 | best captcha acc 0.073 ± 0.061
+Train minus validation char accuracy: 0.270
+
+Batch 16, flat LR 1e-3 @ 50 epochs
+seed 0: final char acc 0.499 | final captcha acc 0.044 | best captcha acc 0.044 (epoch 50)
+seed 1: final char acc 0.147 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+seed 2: final char acc 0.137 | final captcha acc 0.000 | best captcha acc 0.000 (epoch 1)
+MEAN:   final char acc 0.261 ± 0.168 | final captcha acc 0.015 ± 0.021 | best captcha acc 0.015 ± 0.021
+Train minus validation char accuracy: 0.154

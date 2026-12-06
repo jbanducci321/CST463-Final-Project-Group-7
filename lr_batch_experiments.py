@@ -37,6 +37,7 @@ os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
 import numpy as np
 import torch
 
+import captcha
 from captcha import FiveHeadCNN, evaluate, get_device, load_data, loss_fn, set_seed
 
 SEEDS = [0, 1, 2]
@@ -75,6 +76,23 @@ def all_setups():
 # ---------------------------------------------------------------------------
 # Training
 # ---------------------------------------------------------------------------
+
+def use_local_dataset():
+    """captcha.load_data asks Kaggle for the newest dataset version on every
+    call, so a Wi-Fi blip in the middle of the grid crashes the run. Check with
+    Kaggle once here (falling back to the copy already on disk if offline),
+    then hand every later load_data call that same local folder."""
+    handle = "fournierp/captcha-version-2-images"
+    download = captcha.kagglehub.dataset_download
+    try:
+        path = download(handle, output_dir=str(captcha.DATA_DIR))
+    except Exception as error:
+        if not (captcha.DATA_DIR / "samples").is_dir():
+            raise SystemExit(f"Could not reach Kaggle and there is no local copy in {captcha.DATA_DIR}: {error}")
+        print(f"Could not reach Kaggle ({type(error).__name__}); using the local copy in {captcha.DATA_DIR}")
+        path = str(captcha.DATA_DIR)
+    captcha.kagglehub.dataset_download = lambda *args, **kwargs: path
+
 
 def make_deterministic():
     """Ask PyTorch for repeatable GPU results, so rerunning a setup gives the same numbers."""
@@ -326,6 +344,8 @@ def main():
         todo = [(s, seed) for s in setups for seed in args.seeds if f"{s['name']}/seed{seed}" not in runs]
         device = get_device()
         make_deterministic()
+        if todo:
+            use_local_dataset()
         print(f"Device: {device} | {args.epochs} epochs | {len(todo)} runs to do "
               f"({len(setups) * len(args.seeds) - len(todo)} already saved) | results in {out_dir}")
 
