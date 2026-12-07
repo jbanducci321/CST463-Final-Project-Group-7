@@ -1,0 +1,12 @@
+[1/12] Baseline, real only                        seed 0 | val captcha 0.225 | test char 0.725 | test captcha 0.217 | 6s
+[2/12] Baseline, real only                        seed 1 | val captcha 0.350 | test char 0.783 | test captcha 0.335 | 6s
+[3/12] Baseline, real only                        seed 2 | val captcha 0.087 | test char 0.605 | test captcha 0.075 | 6s
+[4/12] Baseline + BN + dropout 0.5, + 5,000 gen   seed 0 | val captcha 0.912 | test char 0.973 | test captcha 0.919 | 43s
+[5/12] Baseline + BN + dropout 0.5, + 5,000 gen   seed 1 | val captcha 0.894 | test char 0.973 | test captcha 0.925 | 42s
+[6/12] Baseline + BN + dropout 0.5, + 5,000 gen   seed 2 | val captcha 0.887 | test char 0.970 | test captcha 0.907 | 42s
+[7/12] CNN-CTC, real only                         seed 0 | val captcha 0.900 | test char 0.979 | test captcha 0.944 | 65s
+[8/12] CNN-CTC, real only                         seed 1 | val captcha 0.919 | test char 0.955 | test captcha 0.925 | 65s
+[9/12] CNN-CTC, real only                         seed 2 | val captcha 0.894 | test char 0.937 | test captcha 0.932 | 65s
+[10/12] CNN-CTC + 5,000 gen (final)                seed 0 | val captcha 1.000 | test char 0.985 | test captcha 0.975 | 502s
+[1/2] CNN-CTC + 5,000 gen (final)                seed 1 | val captcha 1.000 | test char 1.000 | test captcha 1.000 | 511s
+[2/2] CNN-CTC + 5,000 gen (final)                seed 2 | val captcha 1.000 | test char 0.994 | test captcha 0.994 | 504s
